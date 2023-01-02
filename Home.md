@@ -4,6 +4,10 @@ Welcome to the ROXANA-ontology wiki!
 
 The following are some references to help with modelling and usage.
 
+The colours (purple and ocher) correspond to the colour scheme in the Protege ontology editor:
+  - ocher rectangles = classes
+  - purple rectangles = instances.
+
 ## Process sequence, including instructions for action
 - process sequence `:CL3.18_52106     cco:process_precedes     :CL3.19_52106`
    - 52106 as the project number
@@ -14,4 +18,5 @@ The following are some references to help with modelling and usage.
 
 
 # Structure of ROXANA
+- grey rectangles represent the existing structures in the BFO. Rectangles in ocher show the ROXANA-specific extensions
 <img width="1373" alt="StructureROXANA" src="https://user-images.githubusercontent.com/83443958/206461425-7b73a487-de33-438d-8c9d-fae4ea1379b1.PNG">
