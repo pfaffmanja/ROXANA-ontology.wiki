@@ -39,6 +39,7 @@ A unique feature of the Roxana ontology is the possibility of differentiating ex
 These were modelled as classes. The concrete use case is the commissioning of machines after assembly and before completion to the customer. The classes were modelled accordingly as subclasses of `rox:ActOfCommissioning`. 
 
 ### summary of work steps
+The agents in production carry out the work steps in a more or less structured manner. Depending on the complexity, several sub-goals (`rox:SubPlan`) can pay off on an overall goal (`rox:GeneralPlan`). In manufacturing, this subdivision is usually due to the machine components or parts, such as "commissioning of the control system" and "commissioning of the safety doors".
 
 ### representation of machine components
 
