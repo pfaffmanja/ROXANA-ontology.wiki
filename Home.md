@@ -1,49 +1,16 @@
 Welcome to the ROXANA-ontology wiki!
 
-# How to use?
-
-The following are some references to help with modelling and usage.
-
 The colours (purple and ocher) correspond to the colour scheme in the Protege ontology editor:
   - ocher rectangles = classes
   - purple rectangles = instances.
 
-## Process sequence, including instructions for action
-- process sequence `:CL3.18_52106     cco:process_precedes     :CL3.19_52106`
-   - 52106 as the project number
-   - CL3.18 and CL3.19 as the naming for processes
-- act instruction`:ActPrescriptiveLabel_CL3.18_v0     rox:work_instruction_in     :CL3.18_52106`
-<img width="1280" alt="Processes" src="https://user-images.githubusercontent.com/83443958/206462490-bff84689-f2bc-49b1-b58d-498e84dea52d.PNG">
-
-## Stasis as components of process steps 
-- machine `T3i_52106` and `T3i_58012`
-  - 52106 and 58012 referring to different projects of the same mache T3i
-- machine component:
-  - as a part of the machine `:T3i_52106    cco:has_part   :InletValveE94-YA10.4` 
-  - can have 2 stasis (in this example) `:InletValveE94-YA10.4Open` and `:InletValveE94-YA10.4Closed`
-- stasis of machine components as a necessary condition for the execution of a process step `:CL3.18_52106   :has_stasis_part   :InletValveE94-YA10.4Open`
-<img width="982" alt="StasisProcess_inclComponentMachine" src="https://user-images.githubusercontent.com/83443958/210245230-43babd4b-68d0-4f91-a252-56930067964a.PNG">
-
-## Stasis and units
--  specification of states by variables `:ClampD02-X1:6Connected   rox:has_value    :VariableVoltage24`
-   - stasis `:ClampD02-X1:6Connected` of machine component `:ClampD02-X1:6`
-   - variable `:VariableVoltage24`as a recurring variable of similar machine components (here "Clamp")
-<img width="508" alt="Einheiten" src="https://user-images.githubusercontent.com/83443958/210245765-1f4f790b-9aa0-4504-9459-e4e2b5bbf0ac.PNG">
-
-## Planned vs actual process
-- due to the individuality or complexity of expert-bound processes, actual process sequences can deviate from the original plan
-- the [Common Core Ontologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) provides the "Model Relation Ontology" to represent yet not existing or may never existing concepts
-- as so, there exist a ROXANA extension of the "Modal Relation Ontology" (marked in figure by the prefix `modal_rox`)
-- in illustrated example `:ContactorM01-K2Pulled` is part of the planned as well as of the actual process in projekt 52106, but the stasis of `:ContactorM01-K1` differs: `:ContactorM01-K1Pulled` vs. `:ContactorM01-K1NotPulled`
-- also the variable is different than initially planned: `VariableDegree45` vs. `VariableDegree15`
-<img width="1204" alt="PlannedVsRealProcessStasis" src="https://user-images.githubusercontent.com/83443958/210252062-28c2e986-21cb-422e-b47f-c72869c33122.PNG">
-
-
 # Structure of ROXANA
+## classes
 - grey rectangles represent the existing structures in the BFO
 - rectangles in ocher show the ROXANA-specific extensions
 <img width="1373" alt="StructureROXANA" src="https://user-images.githubusercontent.com/83443958/206461425-7b73a487-de33-438d-8c9d-fae4ea1379b1.PNG">
 
+### categorization of human actions
 A unique feature of the Roxana ontology is the possibility of differentiating expert-bound activities in production. For this purpose, different manual work steps were examined and categorized as follows (in alphabetical order): 
 - access
 - attach
@@ -68,6 +35,54 @@ A unique feature of the Roxana ontology is the possibility of differentiating ex
 - unlock
 - upload
 - wait.
+
+These were modelled as classes. The concrete use case is the commissioning of machines after assembly and before completion to the customer. The classes were modelled accordingly as subclasses of `rox:ActOfCommissioning`. 
+
+### summary of work steps
+
+### representation of machine components
+
+### definition of machine variables
+
+### differentiation of agents in the manufacturing 
+
+## object properties
+
+## datatype properties
+
+# How to use it?
+
+The following are some references to help with modelling and usage.
+
+## process sequence, including instructions for action
+- process sequence `:CL3.18_52106     cco:process_precedes     :CL3.19_52106`
+   - 52106 as the project number
+   - CL3.18 and CL3.19 as the naming for processes
+- act instruction`:ActPrescriptiveLabel_CL3.18_v0     rox:work_instruction_in     :CL3.18_52106`
+<img width="1280" alt="Processes" src="https://user-images.githubusercontent.com/83443958/206462490-bff84689-f2bc-49b1-b58d-498e84dea52d.PNG">
+
+## stasis as components of process steps 
+- machine `T3i_52106` and `T3i_58012`
+  - 52106 and 58012 referring to different projects of the same mache T3i
+- machine component:
+  - as a part of the machine `:T3i_52106    cco:has_part   :InletValveE94-YA10.4` 
+  - can have 2 stasis (in this example) `:InletValveE94-YA10.4Open` and `:InletValveE94-YA10.4Closed`
+- stasis of machine components as a necessary condition for the execution of a process step `:CL3.18_52106   :has_stasis_part   :InletValveE94-YA10.4Open`
+<img width="982" alt="StasisProcess_inclComponentMachine" src="https://user-images.githubusercontent.com/83443958/210245230-43babd4b-68d0-4f91-a252-56930067964a.PNG">
+
+## stasis and units
+-  specification of states by variables `:ClampD02-X1:6Connected   rox:has_value    :VariableVoltage24`
+   - stasis `:ClampD02-X1:6Connected` of machine component `:ClampD02-X1:6`
+   - variable `:VariableVoltage24` as a recurring variable of similar machine components (here "Clamp")
+<img width="508" alt="Einheiten" src="https://user-images.githubusercontent.com/83443958/210245765-1f4f790b-9aa0-4504-9459-e4e2b5bbf0ac.PNG">
+
+## planned vs actual process
+- due to the individuality or complexity of expert-bound processes, actual process sequences can deviate from the original plan
+- the [Common Core Ontologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) provides the "Model Relation Ontology" to represent yet not existing or may never existing concepts
+- as so, there exists a ROXANA extension of the "Modal Relation Ontology" (marked in the figure by the prefix `modal_rox`)
+- in illustrated example, `:ContactorM01-K2Pulled` is part of the planned as well as of the actual process in project 52106, but the stasis of `:ContactorM01-K1` differs: `:ContactorM01-K1Pulled` vs `:ContactorM01-K1NotPulled`
+- also, the variable is different than initially planned: `VariableDegree45` vs `VariableDegree15`
+<img width="1204" alt="PlannedVsRealProcessStasis" src="https://user-images.githubusercontent.com/83443958/210252062-28c2e986-21cb-422e-b47f-c72869c33122.PNG">
 
 
 # Transfer and individual adaptation to other expert-based processes
