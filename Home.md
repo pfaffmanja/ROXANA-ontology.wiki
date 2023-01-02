@@ -40,7 +40,8 @@ The colours (purple and ocher) correspond to the colour scheme in the Protege on
 
 
 # Structure of ROXANA
-- grey rectangles represent the existing structures in the BFO. Rectangles in ocher show the ROXANA-specific extensions
+- grey rectangles represent the existing structures in the BFO
+- rectangles in ocher show the ROXANA-specific extensions
 <img width="1373" alt="StructureROXANA" src="https://user-images.githubusercontent.com/83443958/206461425-7b73a487-de33-438d-8c9d-fae4ea1379b1.PNG">
 
 # Transfer and individual adaptation to other expert-based processes
