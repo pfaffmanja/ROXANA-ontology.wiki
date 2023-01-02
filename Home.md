@@ -30,6 +30,14 @@ The colours (purple and ocher) correspond to the colour scheme in the Protege on
    - variable `:VariableVoltage24`as a recurring variable of similar machine components (here "Clamp")
 <img width="508" alt="Einheiten" src="https://user-images.githubusercontent.com/83443958/210245765-1f4f790b-9aa0-4504-9459-e4e2b5bbf0ac.PNG">
 
+## Planned vs actual process
+- due to the individuality or complexity of expert-bound processes, actual process sequences can deviate from the original plan
+- the [Common Core Ontologies](https://github.com/CommonCoreOntology/CommonCoreOntologies) provides the "Model Relation Ontology" to represent yet not existing or may never existing concepts
+- as so, there exist a ROXANA extension of the "Modal Relation Ontology" (marked in figure by the prefix `modal_rox`)
+- in illustrated example `:ContactorM01-K2Pulled` is part of the planned as well as of the actual process in projekt 52106, but the stasis of `:ContactorM01-K1` differs: `:ContactorM01-K1Pulled` vs. `:ContactorM01-K1NotPulled`
+- also the variable is different than initially planned: `VariableDegree45` vs. `VariableDegree15`
+<img width="1204" alt="PlannedVsRealProcessStasis" src="https://user-images.githubusercontent.com/83443958/210252062-28c2e986-21cb-422e-b47f-c72869c33122.PNG">
+
 
 # Structure of ROXANA
 - grey rectangles represent the existing structures in the BFO. Rectangles in ocher show the ROXANA-specific extensions
