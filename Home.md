@@ -22,10 +22,17 @@ The colours (purple and ocher) correspond to the colour scheme in the Protege on
   - as a part of the machine `:T3i_52106    cco:has_part   :InletValveE94-YA10.4` 
   - can have 2 stasis (in this example) `:InletValveE94-YA10.4Open` and `:InletValveE94-YA10.4Closed`
 - stasis of machine components as a necessary condition for the execution of a process step `:CL3.18_52106   :has_stasis_part   :InletValveE94-YA10.4Open`
+<img width="982" alt="StasisProcess_inclComponentMachine" src="https://user-images.githubusercontent.com/83443958/210245230-43babd4b-68d0-4f91-a252-56930067964a.PNG">
 
-<img width="956" alt="StasisProcess_inclComponentMachine" src="https://user-images.githubusercontent.com/83443958/210223270-ac52195e-00d3-431e-bb5f-b9a0c91f9e53.PNG">
+## Stasis and units
+-  specification of states by variables `:ClampD02-X1:6Connected   rox:has_value    :VariableVoltage24`
+   - stasis `:ClampD02-X1:6Connected` of machine component `:ClampD02-X1:6`
+   - variable `:VariableVoltage24`as a recurring variable of similar machine components (here "Clamp")
+<img width="508" alt="Einheiten" src="https://user-images.githubusercontent.com/83443958/210245765-1f4f790b-9aa0-4504-9459-e4e2b5bbf0ac.PNG">
 
 
 # Structure of ROXANA
 - grey rectangles represent the existing structures in the BFO. Rectangles in ocher show the ROXANA-specific extensions
 <img width="1373" alt="StructureROXANA" src="https://user-images.githubusercontent.com/83443958/206461425-7b73a487-de33-438d-8c9d-fae4ea1379b1.PNG">
+
+# Transfer and individual adaptation to other expert-based processes
