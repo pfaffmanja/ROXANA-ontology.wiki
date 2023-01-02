@@ -44,4 +44,30 @@ The colours (purple and ocher) correspond to the colour scheme in the Protege on
 - rectangles in ocher show the ROXANA-specific extensions
 <img width="1373" alt="StructureROXANA" src="https://user-images.githubusercontent.com/83443958/206461425-7b73a487-de33-438d-8c9d-fae4ea1379b1.PNG">
 
+A unique feature of the Roxana ontology is the possibility of differentiating expert-bound activities in production. For this purpose, different manual work steps were examined and categorized as follows (in alphabetical order): 
+- access
+- attach
+- check error
+- close
+- compare
+- connect
+- control
+- disconnect
+- enter
+- fill
+- lock
+- measure
+- move
+- open
+- push
+- remove
+- set
+- start
+- turn off
+- turn on
+- unlock
+- upload
+- wait.
+
+
 # Transfer and individual adaptation to other expert-based processes
