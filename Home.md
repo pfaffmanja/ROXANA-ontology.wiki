@@ -42,6 +42,7 @@ These were modelled as classes. The concrete use case is the commissioning of ma
 The agents in production carry out the work steps in a more or less structured manner. Depending on the complexity, several sub-goals (`rox:SubPlan`) can pay off on an overall goal (`rox:GeneralPlan`). In manufacturing, this subdivision is usually due to the machine components or parts, such as "commissioning of the control system" and "commissioning of the safety doors".
 
 ### representation of machine components
+Machine components represent material entities. The [CCO](https://github.com/pfaffmanja/ROXANA-ontology/wiki/Home/_edit#abbreviations-and-prefixes) represents them as a subclass of [bfo](https://github.com/pfaffmanja/ROXANA-ontology/wiki/Home/_edit#abbreviations-and-prefixes):Object. One of the 12 [CCO](https://github.com/pfaffmanja/ROXANA-ontology/wiki/Home/_edit#abbreviations-and-prefixes) mid-level ontologies is Artifact Ontology. The documentation states: "The Artifact Ontology represents artifacts, their designed qualities and functions, and the specifications that provide models for artifact production or modification. It contains terms representing general types of artifacts including: COMMUNICATION INSTRUMENT, FACILITY, VEHICLE, and WEAPON, and subclasses of each." This inevitably leads to the fact that classes are added by the direct import, which is not relevant to the consideration context. In this example, WEAPON are not suitable for modelling for the commissioning of production machines.
 
 ### definition of machine variables
 
