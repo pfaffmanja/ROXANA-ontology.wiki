@@ -87,3 +87,22 @@ The following are some references to help with modelling and usage.
 
 
 # Transfer and individual adaptation to other expert-based processes
+
+# Abbreviations and Prefixes
+
+| Abbreviation  | Meaning                          |
+| ------------- | -------------------------------- |
+| BFO           | Basic Formal Ontology            |
+| CCO           | Common Core Ontologies           |
+| IOF           | Industrial Ontology Foundy       |
+
+| Prefix | IRI                                                                    |
+| ------ | ---------------------------------------------------------------------- |
+| rdf    | <http://www.w3.org/1999/02/22-rdf-syntax-ns#>                          |
+| owl    | <http://www.w3.org/2002/07/owl#>                                       |
+| rdfs   | <http://www.w3.org/2000/01/rdf-schema#>                                |
+| xsd    | <http://www.w3.org/2001/XMLSchema#>                                    |
+| bfo    | <http://purl.obolibrary.org/obo/>                                      |
+| cco    | <http://www.ontologyrepository.com/CommonCoreOntologies/>              |
+| rox    | <http://linkedfactory.org/vocab/roxana/>                               |
+| :      | <http://linkedfactory.org/vocab/roxana/example>                        |
