@@ -33,6 +33,8 @@ This inevitably leads to the fact that classes are added by the direct import, w
 
 ## object properties
 
+has participant
+   has
 ## datatype properties
 
 # How to use it?
