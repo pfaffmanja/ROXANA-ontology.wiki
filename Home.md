@@ -1,6 +1,6 @@
 Welcome to the ROXANA-ontology wiki!
 
-The colours (purple and ocher) correspond to the colour scheme in the Protege ontology editor:
+The colours (purple and ocher) correspond to the colour scheme in the Protégé ontology editor:
   - ocher rectangles = classes
   - purple rectangles = instances.
 
