@@ -72,7 +72,7 @@ The following will show the ROXANA relations and how they fit into the taxonomy 
 >       - rox:has_stasis
 
 ## datatype properties
-The manufacture of products is usually project-specific. There is also an increasing trend towards lot size one production. The introduction of the relation `has_project_number` therefore seemed logical. There are no further Datatype Properties in version one. May more relations will be added in other releases. 
+The manufacture of products is usually project-specific. There is also an increasing trend towards lot size one production. The introduction of the relation `has_project_number` therefore seemed logical. There are no further datatype properties in version one. May more relations will be added in other releases. 
 
 # How to use it?
 
