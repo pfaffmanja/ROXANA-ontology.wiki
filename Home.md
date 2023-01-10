@@ -24,10 +24,19 @@ The agents in production carry out the work steps in a more or less structured m
 Machine components represent material entities. The [CCO](https://github.com/pfaffmanja/ROXANA-ontology/wiki/Home/_edit#abbreviations-and-prefixes) represents them as a subclass of [bfo](https://github.com/pfaffmanja/ROXANA-ontology/wiki/Home/_edit#abbreviations-and-prefixes):Object. One of the 12 [CCO](https://github.com/pfaffmanja/ROXANA-ontology/wiki/Home/_edit#abbreviations-and-prefixes) mid-level ontologies is Artifact Ontology. The documentation states: 
 > "The Artifact Ontology represents artifacts, their designed qualities and functions, and the specifications that provide models for artifact production or modification. It contains terms representing general types of artifacts including: COMMUNICATION INSTRUMENT, FACILITY, VEHICLE, and WEAPON, and subclasses of each." 
 
-This inevitably leads to the fact that classes are added by the direct import, which is not relevant to the consideration context. In this example, WEAPON is not suitable for modelling for the commissioning of production machines. Instead, there is a lack of machine-specific artifacts, such as CLAMP or CONTACTOR. In the spirit of modularity (as proposed in the CCO documentation), the ROXANA Ontology includes the domain-specific extension of the structures in the Artifact Ontology.
+This inevitably leads to the fact that classes are added by the direct import, which is not relevant to the consideration context. In this example, WEAPON is not suitable for modelling for the commissioning of production machines. Instead, there is a lack of machine-specific artifacts, such as CLAMP or CONTACTOR. In the spirit of modularity (as proposed in the CCO documentation), the ROXANA Ontology includes the domain-specific extension of the structures in the Artifact Ontology, but in a compressed and specified form. 
+This means that concepts which are not related to production have been removed. At the same time, subclasses specified individual classes, such as `Clamp   rdfs:subClassOf   cco:ElectronicComponent`. 
+
+In the current version 1, the modified _Artifact Ontology_ is a direct part of the _ROXANA ontology_. In the spirit of modularity, there will be a separation in a later version, so it is possible to consider the _ArtifactRox Ontology_ separately. 
+
 
 ### definition of machine variables
 
+A variable is an information content entity representing a changeable value, vector, matrix or function within a mathematical expression.
+In the production context, variables play an existential role. Typical examples are production parameters, component parameters (and associated component properties) and process data. Therefore, in ROXANA, the concept "variable" was introduced and is defined as follows: 
+> "A variable is an information content entity representing a changeable value, vector, matrix or function within a mathematical expression."
+
+In ROXANA, the following variables have been defined based on the reference examples: `Speed`, `Pressure`, `Current`, `Temperature`, `Revolution`, `Repetition`, `Angle` and `Time`. This does not represent a complete enumeration. Therefore, specific variables of the observation need to be added individually. At the same time, participation is requested (see here). In perspective, it is conceivable to categorize (similar to the X Ontology) with a corresponding number of variables. 
 
 ### differentiation of agents in the manufacturing 
 
