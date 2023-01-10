@@ -47,29 +47,29 @@ In the BFO, the class `bfo:role` is defined. The CCO specifies this concept by `
 ## object properties
 The following will show the ROXANA relations and how they fit into the taxonomy of BFO and CCO:
 >  - bfo:BFO_0000051 (rdfs:label   "has part"@en)
->         - cco:has_process_part
->               - rox:has_stasis_part
+>       - cco:has_process_part
+>           - rox:has_stasis_part
 >  - ro:RO_00000_57 (rdfs:label   "has participant"@en)
->         - rox:is_stasis_of
+>       - rox:is_stasis_of
 >  - cco:is_about
->         - cco:designates
->               - rox:value_of
->         - cco:prescribes
->               - rox:work_instruction_in
->               - rox:is_part_of_plan
+>       - cco:designates
+>           - rox:value_of
+>       - cco:prescribes
+>           - rox:work_instruction_in
+>           - rox:is_part_of_plan
 >  - cco:is_cause_of
->         - rox:change_stasis
+>       - rox:change_stasis
 >  - cco:is_subject_of
->         - cco:designated_by
->               - rox:has_value
->         - cco:prescribed_by
->               - rox:uses_work_instruction
+>       - cco:designated_by
+>           - rox:has_value
+>       - cco:prescribed_by
+>           - rox:uses_work_instruction
 >  - bfo:BFO_0000050 (rdfs:label   "part of"@en)
->         - cco:is_part_of_process
->               - rox:machine_error_is_part_of
->               - rox:stasis_is_part_of
+>       - cco:is_part_of_process
+>           - rox:machine_error_is_part_of
+>           - rox:stasis_is_part_of
 >  - ro:RO_00000_56 (rdfs:label   "participates in"@en)
->         - rox:has_stasis
+>       - rox:has_stasis
 
 ## datatype properties
 Will be added shortly.
