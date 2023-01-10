@@ -39,7 +39,8 @@ In the production context, variables play an existential role. Typical examples 
 In ROXANA, the following variables have been defined based on the reference examples: `Speed`, `Pressure`, `Current`, `Temperature`, `Revolution`, `Repetition`, `Angle` and `Time`. This does not represent a complete enumeration. Therefore, specific variables of the observation need to be added individually. At the same time, participation is requested (see here). In perspective, it is conceivable to categorize (similar to the _Measurement CCO_) with a corresponding number of variables. 
 
 ### differentiation of agents in the manufacturing 
-In the BFO, the class `bfo:role` is defined. The CCO specifies this concept by `cco:OccupationRole`. The ROXANA ontology also creates a further concretization for the functions relevant to production. The following roles are defined: `Accounting`, `Chief Execution Officer`, `Commissioning Engineer`, `Computer Scientist`, `Electrical Assembler`, `End Costumer`, `Logistic`, `Mechanical Assembler`, `Mechanical Engineer`, `Project Manager`, `Purchaser`, `Researcher`, and `Technical Documentor`.
+In the BFO, the class `bfo:role` is defined. The CCO specifies this concept by `cco:OccupationRole`. The ROXANA ontology also creates a further concretization for the functions relevant to production. The following roles are defined: 
+>`Accounting`, `Chief Execution Officer`, `Commissioning Engineer`, `Computer Scientist`, `Electrical Assembler`, `End Costumer`, `Logistic`, `Mechanical Assembler`, `Mechanical Engineer`, `Project Manager`, `Purchaser`, `Researcher`, and `Technical Documentor`.
 
 ## object properties
 Will be added shortly.
