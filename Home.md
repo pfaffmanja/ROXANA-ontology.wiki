@@ -42,10 +42,10 @@ In ROXANA, the following variables have been defined based on the reference exam
 In the BFO, the class `bfo:role` is defined. The CCO specifies this concept by `cco:OccupationRole`. The ROXANA ontology also creates a further concretization for the functions relevant to production. The following roles are defined: `Accounting`, `Chief Execution Officer`, `Commissioning Engineer`, `Computer Scientist`, `Electrical Assembler`, `End Costumer`, `Logistic`, `Mechanical Assembler`, `Mechanical Engineer`, `Project Manager`, `Purchaser`, `Researcher`, and `Technical Documentor`.
 
 ## object properties
+Will be added shortly.
 
-has participant
-   has
 ## datatype properties
+Will be added shortly.
 
 # How to use it?
 
@@ -83,6 +83,7 @@ The following are some references to help with modelling and usage.
 
 
 # Transfer and individual adaptation to other expert-based processes
+Will be added shortly.
 
 # Abbreviations and Prefixes
 
