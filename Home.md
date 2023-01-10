@@ -36,7 +36,9 @@ A variable is an information content entity representing a changeable value, vec
 In the production context, variables play an existential role. Typical examples are production parameters, component parameters (and associated component properties) and process data. Therefore, in ROXANA, the concept "variable" was introduced and is defined as follows: 
 > "A variable is an information content entity representing a changeable value, vector, matrix or function within a mathematical expression."
 
-In ROXANA, the following variables have been defined based on the reference examples: `Speed`, `Pressure`, `Current`, `Temperature`, `Revolution`, `Repetition`, `Angle` and `Time`. This does not represent a complete enumeration. Therefore, specific variables of the observation need to be added individually. At the same time, participation is requested (see here). In perspective, it is conceivable to categorize (similar to the _Measurement CCO_) with a corresponding number of variables. 
+In ROXANA, the following variables have been defined based on the reference examples: 
+>`Speed`, `Pressure`, `Current`, `Temperature`, `Revolution`, `Repetition`, `Angle` and `Time`. 
+This does not represent a complete enumeration. Therefore, specific variables of the observation need to be added individually. At the same time, participation is requested (see here). In perspective, it is conceivable to categorize (similar to the _Measurement CCO_) with a corresponding number of variables. 
 
 ### differentiation of agents in the manufacturing 
 In the BFO, the class `bfo:role` is defined. The CCO specifies this concept by `cco:OccupationRole`. The ROXANA ontology also creates a further concretization for the functions relevant to production. The following roles are defined: 
