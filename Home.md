@@ -46,6 +46,11 @@ In the BFO, the class `bfo:role` is defined. The CCO specifies this concept by `
 
 ## object properties
 Will be added shortly.
+- Property1
+   - Property1
+   - Property1
+       - Property1
+   - Property1
 
 ## datatype properties
 Will be added shortly.
