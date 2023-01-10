@@ -119,6 +119,7 @@ Will be added shortly.
 | BFO           | Basic Formal Ontology            |
 | CCO           | Common Core Ontologies           |
 | IOF           | Industrial Ontology Foundy       |
+| RO            | Relation Ontology                |
 
 | Prefix | IRI                                                                    |
 | ------ | ---------------------------------------------------------------------- |
