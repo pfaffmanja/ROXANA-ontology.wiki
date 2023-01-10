@@ -45,7 +45,7 @@ In the BFO, the class `bfo:role` is defined. The CCO specifies this concept by `
 >`Accounting`, `Chief Execution Officer`, `Commissioning Engineer`, `Computer Scientist`, `Electrical Assembler`, `End Costumer`, `Logistic`, `Mechanical Assembler`, `Mechanical Engineer`, `Project Manager`, `Purchaser`, `Researcher`, and `Technical Documentor`.
 
 ## object properties
-The following will show the ROXANA relations and how they fit into the taxonomy of BFO and CCO:
+The following will show the ROXANA relations and how they fit into the taxonomy of BFO, RO, and CCO:
 >  - bfo:BFO_0000051 (rdfs:label   "has part"@en)
 >       - cco:has_process_part
 >           - rox:has_stasis_part
